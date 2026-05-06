@@ -3,14 +3,14 @@ import { getDatabase } from "firebase/database";
 
 
 const firebaseConfig = {
-  apiKey: "AIzaSyC7qfdvS38S2yGVZE0P6S0oECVpAj75iPc",
-  authDomain: "chisendwebsite.firebaseapp.com",
-  databaseURL: "https://chisendwebsite-default-rtdb.firebaseio.com",
-  projectId: "chisendwebsite",
-  storageBucket: "chisendwebsite.firebasestorage.app",
-  messagingSenderId: "129465630714",
-  appId: "1:129465630714:web:c7cedbc79391c4408bae43",
-  measurementId: "G-FWYG6QNV73"
+  apiKey: "AIzaSyAl3JaxvF0hG2so7oPBgSOfu05Khjnfp58",
+  authDomain: "chisendwebsite-f1dc2.firebaseapp.com",
+  databaseURL: "https://chisendwebsite-f1dc2-default-rtdb.firebaseio.com",
+  projectId: "chisendwebsite-f1dc2",
+  storageBucket: "chisendwebsite-f1dc2.firebasestorage.app",
+  messagingSenderId: "26462162151",
+  appId: "1:26462162151:web:52ba6e811e2fcadccce642",
+  measurementId: "G-KK27WH3271"
 };
 
 // Initialize Firebase
